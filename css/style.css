@@ -1,0 +1,400 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1e293b;
+}
+
+header {
+    background: #123b67;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #123b67;
+    margin: 30px 0 15px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+header {
+    background: #ffffff;
+    padding: 18px 6%;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #123b67;
+}
+
+.logo span {
+    color: #f0a52b;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #f0a52b;
+}
+
+.nav-buttons a {
+    display: inline-block;
+    padding: 11px 17px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-btn {
+    color: #123b67;
+}
+
+.register-btn {
+    background: #123b67;
+    color: white;
+}
+
+.hero {
+    min-height: 570px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #102f53, #1c6590);
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-label {
+    display: inline-block;
+    color: #ffc15a;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero-content p {
+    color: #e0edf7;
+    font-size: 19px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-buttons a {
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-primary {
+    background: #f0a52b;
+    color: #102f53;
+}
+
+.hero-secondary {
+    border: 1px solid white;
+    color: white;
+}
+
+.rooms {
+    padding: 80px 6%;
+    background: #f4f7fb;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #e49a21;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.section-title p {
+    color: #64748b;
+}
+
+.room-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.room-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.room-card:hover {
+    transform: translateY(-7px);
+}
+
+.room-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.room-info {
+    padding: 22px;
+}
+
+.available {
+    color: #16834a;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.room-info h3 {
+    margin: 15px 0 10px;
+    color: #123b67;
+}
+
+.room-info p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.room-details {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.room-info a {
+    display: block;
+    text-align: center;
+    padding: 13px;
+    background: #123b67;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+@media (max-width: 900px) {
+    .room-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .room-container {
+        grid-template-columns: 1fr;
+    }
+}
+.about {
+    padding: 90px 8%;
+    background: white;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-content span {
+    color: #e49a21;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    color: #123b67;
+    margin: 18px 0;
+}
+
+.about-content p {
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+.contact {
+    padding: 80px 6%;
+    background: #f4f7fb;
+}
+
+.contact-info {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.contact-info p {
+    padding: 12px 0;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+}
+.footer {
+    background: #102f53;
+    color: white;
+    padding: 45px 6%;
+    text-align: center;
+}
+
+.footer h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.footer h2 span {
+    color: #f0a52b;
+}
+
+.footer p {
+    color: #dbeafe;
+    font-size: 15px;
+}
+
+.copyright {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #34516f;
+}
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(120deg, #102f53, #1c6590);
+}
+
+.login-form {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.login-form h2 {
+    text-align: center;
+    color: #123b67;
+    font-size: 30px;
+}
+
+.login-form h2 span {
+    color: #f0a52b;
+}
+
+.login-form h3 {
+    text-align: center;
+    margin: 20px 0 30px;
+    color: #334155;
+}
+
+.login-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #123b67;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background: #1c6590;
+}
+
+.login-form p {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-form a {
+    color: #123b67;
+    font-weight: bold;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration: none;
+}
